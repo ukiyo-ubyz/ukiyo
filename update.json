@@ -1,15 +1,11 @@
 {
- "version": "1.6.1",
+ "version": "1.6.2",
  "minecraft": "26.3",
- "file": "ukiyo-1.6.1.jar",
- "sha256": "a218c823feae20594941960718a8ac08479a196e9c279ad4c44210a013895a1d",
- "size": 5820647,
+ "file": "ukiyo-1.6.2.jar",
+ "sha256": "d8704b858bc1aeb6e204f31708403a1c95d407d53c4b310a425219d43891d6e3",
+ "size": 5821773,
  "notes": [
-  "Updates right in the game",
-  "Send your ideas from the menu",
-  "Hanami walks next to you",
-  "Upload any picture as a cape",
-  "New logo"
+  "Others see your changes almost at once"
  ],
  "discord": "https://discord.gg/jcWrgp94nD",
  "ideas": "aHR0cHM6Ly9kaXNjb3JkLmNvbS9hcGkvd2ViaG9va3MvMTU4NzYwMDU3Nzk3MjQwNDQ4NC9OamR0TFFCMmRWTVVCRUJJZ1VKMnNyWHhOdUoxbTh3LVdGNExYMUFZNHpJdzdkU0F0SDRKUjVka3d3UXNWVHlMNl84bQ=="
