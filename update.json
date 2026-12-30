@@ -1,12 +1,12 @@
 {
- "version": "1.7.1",
+ "version": "1.8.0",
  "minecraft": "26.3",
- "file": "ukiyo-1.7.1.jar",
- "sha256": "49ed86979ff1d794d65af0833496c0930fa3d49eb4950806115d2c5cc67bd14b",
- "size": 8925907,
+ "file": "ukiyo-1.8.0.jar",
+ "sha256": "a9afa6fdf8cc4cb724db591ef09255b226b05d47a36581b8bcd78f4a5ab86e38",
+ "size": 8958630,
  "notes": [
-  "Move and resize every cosmetic: new Adjust button",
-  "Eye items can be fitted to the eyes of your skin"
+  "Name effects: 24 colors and 15 effects for your name",
+  "Seen above your head, in the tab list and in the chat"
  ],
  "discord": "https://discord.gg/jcWrgp94nD",
  "ideas": "aHR0cHM6Ly9kaXNjb3JkLmNvbS9hcGkvd2ViaG9va3MvMTU4NzYwMDU3Nzk3MjQwNDQ4NC9OamR0TFFCMmRWTVVCRUJJZ1VKMnNyWHhOdUoxbTh3LVdGNExYMUFZNHpJdzdkU0F0SDRKUjVka3d3UXNWVHlMNl84bQ=="
