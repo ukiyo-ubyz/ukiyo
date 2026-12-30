@@ -1,11 +1,12 @@
 {
- "version": "1.6.2",
+ "version": "1.6.3",
  "minecraft": "26.3",
- "file": "ukiyo-1.6.2.jar",
- "sha256": "d8704b858bc1aeb6e204f31708403a1c95d407d53c4b310a425219d43891d6e3",
- "size": 5821773,
+ "file": "ukiyo-1.6.3.jar",
+ "sha256": "71b5a4a46bf69905e36531c03b2bc56a7aeab2536d5573802d1ea650ddc1c141",
+ "size": 5843843,
  "notes": [
-  "Others see your changes almost at once"
+  "Everything sits right: no more items stuck in the head",
+  "Wings, swords and shoulder pets make room when you move"
  ],
  "discord": "https://discord.gg/jcWrgp94nD",
  "ideas": "aHR0cHM6Ly9kaXNjb3JkLmNvbS9hcGkvd2ViaG9va3MvMTU4NzYwMDU3Nzk3MjQwNDQ4NC9OamR0TFFCMmRWTVVCRUJJZ1VKMnNyWHhOdUoxbTh3LVdGNExYMUFZNHpJdzdkU0F0SDRKUjVka3d3UXNWVHlMNl84bQ=="
