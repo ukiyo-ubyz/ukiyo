@@ -1,13 +1,15 @@
 {
- "version": "1.8.1",
+ "version": "1.9.0",
  "minecraft": "26.3",
- "file": "ukiyo-1.8.1.jar",
- "sha256": "148e7433c96638584677c77a445f8114e12c98031289784416f3efdb79a5332a",
- "size": 8818961,
+ "file": "ukiyo-1.9.0.jar",
+ "sha256": "f0a74c29a53c6f6c4272014da754c944ac4399033f440ba7b43d2b6e58231b06",
+ "size": 10174775,
  "notes": [
-  "Fixed: name effects now work together with Polydium",
-  "Name colors and effects change live for everyone",
-  "New logo: a clean white U"
+  "Emote wheel: hold B, 50 emotes",
+  "Make your own colors and gradients for your name",
+  "Name effects and outline fixed everywhere",
+  "U logo in the tab list, plushie floats beside you",
+  "New menu with tabs, popup for new versions"
  ],
  "discord": "https://discord.gg/jcWrgp94nD",
  "ideas": "aHR0cHM6Ly9kaXNjb3JkLmNvbS9hcGkvd2ViaG9va3MvMTU4NzYwMDU3Nzk3MjQwNDQ4NC9OamR0TFFCMmRWTVVCRUJJZ1VKMnNyWHhOdUoxbTh3LVdGNExYMUFZNHpJdzdkU0F0SDRKUjVka3d3UXNWVHlMNl84bQ=="
