@@ -1,12 +1,13 @@
 {
- "version": "1.6.3",
+ "version": "1.7.0",
  "minecraft": "26.3",
- "file": "ukiyo-1.6.3.jar",
- "sha256": "71b5a4a46bf69905e36531c03b2bc56a7aeab2536d5573802d1ea650ddc1c141",
- "size": 5843843,
+ "file": "ukiyo-1.7.0.jar",
+ "sha256": "76341ae58888bc6c2e3000096d3cfd1465faf2a8b7142f132cfbdb018d4a3b88",
+ "size": 8917578,
  "notes": [
-  "Everything sits right: no more items stuck in the head",
-  "Wings, swords and shoulder pets make room when you move"
+  "97 new cosmetics, many in anime style",
+  "Favorites: give anything a heart",
+  "12 new capes"
  ],
  "discord": "https://discord.gg/jcWrgp94nD",
  "ideas": "aHR0cHM6Ly9kaXNjb3JkLmNvbS9hcGkvd2ViaG9va3MvMTU4NzYwMDU3Nzk3MjQwNDQ4NC9OamR0TFFCMmRWTVVCRUJJZ1VKMnNyWHhOdUoxbTh3LVdGNExYMUFZNHpJdzdkU0F0SDRKUjVka3d3UXNWVHlMNl84bQ=="
