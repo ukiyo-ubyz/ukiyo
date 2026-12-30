@@ -1,15 +1,14 @@
 {
- "version": "1.9.0",
+ "version": "1.10.0",
  "minecraft": "26.3",
- "file": "ukiyo-1.9.0.jar",
- "sha256": "f0a74c29a53c6f6c4272014da754c944ac4399033f440ba7b43d2b6e58231b06",
- "size": 10174775,
+ "file": "ukiyo-1.10.0.jar",
+ "sha256": "ad24d8b552685fd69237c08e29e8a886c52fbd54fd530d6a1de10aa9a822ff48",
+ "size": 10340853,
  "notes": [
-  "Emote wheel: hold B, 50 emotes",
-  "Make your own colors and gradients for your name",
-  "Name effects and outline fixed everywhere",
-  "U logo in the tab list, plushie floats beside you",
-  "New menu with tabs, popup for new versions"
+  "Tab list: name effects and U logo now over every other mod",
+  "New emote: Boxenstopp with a real racing car",
+  "31 emotes work while you walk, like the Ninja Run",
+  "New: Zombie Walk, Airplane and Giddy Up"
  ],
  "discord": "https://discord.gg/jcWrgp94nD",
  "ideas": "aHR0cHM6Ly9kaXNjb3JkLmNvbS9hcGkvd2ViaG9va3MvMTU4NzYwMDU3Nzk3MjQwNDQ4NC9OamR0TFFCMmRWTVVCRUJJZ1VKMnNyWHhOdUoxbTh3LVdGNExYMUFZNHpJdzdkU0F0SDRKUjVka3d3UXNWVHlMNl84bQ=="
