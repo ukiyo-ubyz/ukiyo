@@ -1,14 +1,14 @@
 {
- "version": "1.10.2",
+ "version": "1.11.1",
  "minecraft": "26.4",
- "file": "ukiyo-1.10.2-mc26.4.jar",
- "sha256": "9eb2e1de49d6eb722f0b1fd07359807924bc74fc044671fc343bcf28babd6ef9",
- "size": 10352700,
+ "file": "ukiyo-1.11.1-mc26.4.jar",
+ "sha256": "36f6b3db399629e4bf11b14c302737a515cb24c6d6f6dc619c46f6085ebdc1da",
+ "size": 11029838,
  "notes": [
-  "The emote menu and the emote wheel now show you with your own skin",
-  "New button beside the name in the menu: it takes you to the Discord",
-  "Ukiyo now works with every version from 1.21 to 26.4.1",
-  "Cosmetics, name effects and the U logo only show for players who use Ukiyo right now"
+  "28 trails that follow you when you move",
+  "All 34 capes redrawn, twice as sharp",
+  "Hide single kinds: Settings, Show & hide",
+  "Names on signs look right again"
  ],
  "discord": "https://discord.gg/jcWrgp94nD",
  "ideas": "aHR0cHM6Ly9kaXNjb3JkLmNvbS9hcGkvd2ViaG9va3MvMTU4NzYwMDU3Nzk3MjQwNDQ4NC9OamR0TFFCMmRWTVVCRUJJZ1VKMnNyWHhOdUoxbTh3LVdGNExYMUFZNHpJdzdkU0F0SDRKUjVka3d3UXNWVHlMNl84bQ=="
