@@ -1,14 +1,14 @@
 {
- "version": "1.10.0",
+ "version": "1.10.2",
  "minecraft": "26.3",
- "file": "ukiyo-1.10.0.jar",
- "sha256": "ad24d8b552685fd69237c08e29e8a886c52fbd54fd530d6a1de10aa9a822ff48",
- "size": 10340853,
+ "file": "ukiyo-1.10.2.jar",
+ "sha256": "a77349daaa77bdfc21cd51b6382402d0ca4d6a7a9c0ec48f5513f78870562eec",
+ "size": 10352190,
  "notes": [
-  "Tab list: name effects and U logo now over every other mod",
-  "New emote: Boxenstopp with a real racing car",
-  "31 emotes work while you walk, like the Ninja Run",
-  "New: Zombie Walk, Airplane and Giddy Up"
+  "The emote menu and the emote wheel now show you with your own skin",
+  "New button beside the name in the menu: it takes you to the Discord",
+  "Ukiyo now works with every version from 1.21 to 26.4.1",
+  "Cosmetics, name effects and the U logo only show for players who use Ukiyo right now"
  ],
  "discord": "https://discord.gg/jcWrgp94nD",
  "ideas": "aHR0cHM6Ly9kaXNjb3JkLmNvbS9hcGkvd2ViaG9va3MvMTU4NzYwMDU3Nzk3MjQwNDQ4NC9OamR0TFFCMmRWTVVCRUJJZ1VKMnNyWHhOdUoxbTh3LVdGNExYMUFZNHpJdzdkU0F0SDRKUjVka3d3UXNWVHlMNl84bQ=="

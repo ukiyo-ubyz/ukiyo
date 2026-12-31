@@ -1,0 +1,15 @@
+{
+ "version": "1.10.2",
+ "minecraft": "1.21.10",
+ "file": "ukiyo-1.10.2-mc1.21.10.jar",
+ "sha256": "3f84c1ecfddc23c403187b7913b7eb59b160b1de832d9ba9909f8829cf2c11cc",
+ "size": 10357067,
+ "notes": [
+  "The emote menu and the emote wheel now show you with your own skin",
+  "New button beside the name in the menu: it takes you to the Discord",
+  "Ukiyo now works with every version from 1.21 to 26.4.1",
+  "Cosmetics, name effects and the U logo only show for players who use Ukiyo right now"
+ ],
+ "discord": "https://discord.gg/jcWrgp94nD",
+ "ideas": "aHR0cHM6Ly9kaXNjb3JkLmNvbS9hcGkvd2ViaG9va3MvMTU4NzYwMDU3Nzk3MjQwNDQ4NC9OamR0TFFCMmRWTVVCRUJJZ1VKMnNyWHhOdUoxbTh3LVdGNExYMUFZNHpJdzdkU0F0SDRKUjVka3d3UXNWVHlMNl84bQ=="
+}
