@@ -1,14 +1,14 @@
 {
- "version": "1.11.1",
+ "version": "1.11.2",
  "minecraft": "1.21.1",
- "file": "ukiyo-1.11.1-mc1.21.1.jar",
- "sha256": "f1d40e35c6f98054e972c7876d6a5058835c280dbcb260510b75959421e87092",
- "size": 11050600,
+ "file": "ukiyo-1.11.2-mc1.21.1.jar",
+ "sha256": "bb138f8a5958a7e071a5477a3ff82c2c2b03f5700e21e32ce0710d3c4daddff0",
+ "size": 11050863,
  "notes": [
+  "Names are always shown completely",
   "28 trails that follow you when you move",
   "All 34 capes redrawn, twice as sharp",
-  "Hide single kinds: Settings, Show & hide",
-  "Names on signs look right again"
+  "Hide single kinds: Settings, Show & hide"
  ],
  "discord": "https://discord.gg/jcWrgp94nD",
  "ideas": "aHR0cHM6Ly9kaXNjb3JkLmNvbS9hcGkvd2ViaG9va3MvMTU4NzYwMDU3Nzk3MjQwNDQ4NC9OamR0TFFCMmRWTVVCRUJJZ1VKMnNyWHhOdUoxbTh3LVdGNExYMUFZNHpJdzdkU0F0SDRKUjVka3d3UXNWVHlMNl84bQ=="
